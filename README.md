@@ -1,34 +1,35 @@
-# Han Ai
+### Han Ai
 
-I work on mobile robot navigation with ROS 1 and RTL optimization
-with Yosys. My research interests also include computer vision
-and reproducible research software.
+I'm an undergraduate in Electronic Information Engineering
+(Class of 2028). My work spans computer vision, robotics and
+control, and electronic design automation.
 
-## Selected projects
+#### Research
 
-### [ros-cruise-control](https://github.com/AI-willson/ros-cruise-control)
+- **Computer vision.** Lightweight detection and counting of
+  densely planted flax seedlings, with a focus on duplicate
+  detections and error cancellation.
+- **Robotic manipulation.** Contact selection and motion control
+  for pushing objects with unknown center-of-mass offsets,
+  evaluated in Pymunk and MuJoCo.
+- **ECG screening.** Cross-hospital evaluation of single-lead
+  ECG screening under fixed human-review budgets.
+- **Formal methods.** Contributed to the formalization of
+  stochastic Chomp winning-probability recurrences in Lean 4.
 
-C++ navigation plugins for a rectangular omnidirectional robot
-running ROS 1 Melodic.
+#### Open-source repositories
 
-When a target pose is obstructed, the planner searches for a
-reachable alternative within the original goal tolerance.
-The local controller checks the area swept by the robot during
-motion and braking.
+- [**ros-cruise-control**](https://github.com/AI-willson/ros-cruise-control)
+  — C++ navigation plugins for an omnidirectional robot running
+  ROS 1 Melodic, including goal-region planning, swept-footprint
+  collision checks and blocked-passage replanning.  
+  [Navigation guide](https://github.com/AI-willson/ros-cruise-control/blob/main/src/cruise_control/README.md)
+  · [Ceres solver notes](https://github.com/AI-willson/ros-cruise-control/blob/main/src/cruise_slam_solver/UPSTREAM.md)
 
-[Planning and avoidance](https://github.com/AI-willson/ros-cruise-control/blob/main/src/cruise_control/README.md#planning-and-avoidance)
-· [Laser scan replay](https://github.com/AI-willson/ros-cruise-control/blob/main/src/cruise_control/README.md#ros-tests)
-
-### [yosys-pmux-opt](https://github.com/AI-willson/yosys-pmux-opt)
-
-A C++ RTL optimization pass integrated into the Yosys
-`synth_intel` flow through a source patch.
-
-The pass merges identical `$pmux` columns, rewrites eligible
-priority chains and shares arithmetic units across branches.
-The repository includes nine RTL benchmarks and scripts for
-logic utilization measurements and equivalence checking.
-
-[Implementation](https://github.com/AI-willson/yosys-pmux-opt/blob/main/src/pmux_opt.cc)
-· [Equivalence tests](https://github.com/AI-willson/yosys-pmux-opt/blob/main/tests/test_generated_equivalence.py)
-· [Experimental results](https://github.com/AI-willson/yosys-pmux-opt#recorded-results)
+- [**yosys-pmux-opt**](https://github.com/AI-willson/yosys-pmux-opt)
+  — A C++ RTL optimization pass for Yosys with `$pmux` column
+  merging, priority-chain rewriting and arithmetic sharing.
+  Includes a `synth_intel` integration patch, Cyclone IV
+  benchmarks and EQY equivalence checks.  
+  [Pass source](https://github.com/AI-willson/yosys-pmux-opt/blob/main/src/pmux_opt.cc)
+  · [Recorded results](https://github.com/AI-willson/yosys-pmux-opt#recorded-results)
